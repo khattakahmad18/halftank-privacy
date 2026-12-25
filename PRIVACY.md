@@ -1,6 +1,6 @@
 # Halftank Privacy Policy
 
-Last updated: 21 December 2026
+Last updated: 25 December 2026
 
 Halftank is a Chrome extension that shows how much of your Claude, Gemini and ChatGPT usage is gone, and which AI to use now.
 
@@ -18,6 +18,7 @@ After installing, Halftank shows a welcome screen that explains what it reads. I
 - **Your ChatGPT sign-in key, only if you turn on "Fast updates":** see the next part.
 - **On those websites while you use them:** sizes, positions, colors and fonts, to find a good place for the usage bar, and which of the three sites you are on.
 - **Next to the message box on claude.ai:** if your plan has no usage page, Halftank looks for Claude's own message that a limit is reached. It looks only outside the chat and the text you type. It saves the return time, not the message.
+- On ChatGPT Free, Halftank counts how many files you attach and reads ChatGPT's upload limit notices. It saves only the times on your computer. It never reads file names, file contents or your chats.
 - **In a chat:** how many messages are on the page, to remind you when a chat gets long. Only the number is used. It is not saved. On claude.ai and gemini.google.com, and on chatgpt.com with "Fast updates" on, it also looks at the size of the last reply, to see when it is finished. To notice that you opened another chat, the page's address is kept in memory until you close the page.
 - **When you open a page:** Halftank notes the time a Claude or ChatGPT page was opened. This is kept in memory only, until Chrome closes. Halftank does not keep a list of the pages you visit.
 
